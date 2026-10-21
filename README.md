@@ -1,92 +1,77 @@
-<h1 align="center">Hi, I'm Muhammad Daniyal 👋</h1>
+# Muhammad Daniyal Rajput
 
-<p align="center">
-  <strong>Full Stack Developer &bull; AI Agent Builder &bull; Automation Expert</strong>
-</p>
+### Agentic AI Developer · Full-Stack Web Developer · Data Science Student
 
-<p align="center">
-  <a href="https://www.daniyalxdev.me">Portfolio</a> &bull;
-  <a href="https://www.linkedin.com/in/muhammaddaniyalrajput">LinkedIn</a> &bull;
-  <a href="mailto:daniyalashraf9790@gmail.com">Email</a>
-</p>
+I build practical software at the intersection of **agentic AI, LLM applications, backend APIs, and modern web development**. My current direction combines hands-on experimentation with AI agents and automation with full-stack product development using TypeScript, Python, Next.js, and FastAPI.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16-black?logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind" />
-</p>
+[Portfolio](https://www.daniyalxdev.me) · [LinkedIn](https://www.linkedin.com/in/muhammaddaniyalrajput) · [Email](mailto:daniyalashraf9790@gmail.com)
 
----
+## About Me
 
-### About Me
+- Data Science student at **QUEST University Nawabshah** and participant in the **Governor Sindh IT Initiative**.
+- Exploring AI agents, multi-agent systems, RAG workflows, MCP, LLM-powered products, and practical AI research.
+- Building full-stack applications with a focus on clear interfaces, useful APIs, and maintainable project structure.
+- Interested in contributing to open source and growing toward AI engineering and full-stack development opportunities.
 
-- Building full-stack web applications and AI-powered solutions with **2+ years** of experience
-- Data Science student at **QUEST University Nawabshah** | Governor Sindh IT Initiative
-- Focused on **AI Agents**, **RAG systems**, and **workflow automation**
-- Currently building autonomous web solutions that help companies move faster
+## Current Focus
 
----
+- Designing and experimenting with agentic workflows and AI automation.
+- Building LLM-enabled applications and retrieval-augmented generation systems.
+- Developing modern web products with Next.js, React, TypeScript, Tailwind CSS, and FastAPI.
+- Learning through projects involving MCP, OpenAI Agents SDK patterns, backend APIs, and AI-powered interfaces.
 
-### Tech Stack
+## Selected Projects
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | TypeScript, JavaScript, Python, HTML, CSS |
-| **Frontend** | Next.js (App Router), React 19, Tailwind CSS v4, Framer Motion, shadcn/ui |
-| **Backend** | FastAPI, Node.js, Next.js API Routes |
-| **AI & Automation** | OpenAI Agents SDK, RAG pipelines, LangChain, Hugging Face |
-| **Databases** | PostgreSQL, Firestore, Firebase |
-| **CMS** | Sanity.io v3 |
-| **Tools** | Git, GitHub, VS Code, Postman, Vercel, Streamlit |
+### [Q4 Hackathon II](https://github.com/muhammaddaniyalrajput/Q4-Hackhthon-II) · [Live demo](https://q4-hackhthon-ii.vercel.app)
 
----
+A full-stack task-management application with authentication, a responsive dashboard, task CRUD operations, and a FastAPI backend. The project demonstrates end-to-end product development across a Next.js frontend, JWT authentication, SQLModel, PostgreSQL, and API integration.
 
-### Featured Projects
+**Technologies:** Next.js, TypeScript, React, Tailwind CSS, FastAPI, SQLModel, PostgreSQL
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**Portfolio**](https://www.daniyalxdev.me) | Futuristic portfolio with AI chatbot assistant, glassmorphism UI, and Sanity CMS | Next.js 16, Tailwind v4, Framer Motion, Sanity |
-| [**AI Employee**](https://github.com/muhammaddaniyalrajput/AI-Employee) | Personal AI Employee — Hackathon Bronze Tier foundation project | AI Agents, Python |
-| [**MediAI**](https://github.com/muhammaddaniyalrajput/MediAI) | AI-powered medical assistant built with Gemini Pro | Gemini API, Python |
-| [**XDev Intelligence**](https://github.com/muhammaddaniyalrajput/xdev-intelligence-website) | Modern agency website with clean architecture | Next.js 14, TypeScript, Tailwind CSS |
-| [**RAG Agent**](https://github.com/muhammaddaniyalrajput/RAG_AGENT) | Retrieval-Augmented Generation agent system | Python, AI/ML |
-| [**Physical AI & Humanoid Robotics**](https://github.com/muhammaddaniyalrajput/Physical-AI-Humanoid-Robotics-Book) | Comprehensive capstone course documentation with Docusaurus | Docusaurus, Documentation |
+### [Physical AI & Humanoid Robotics Book](https://github.com/muhammaddaniyalrajput/Physical-AI-Humanoid-Robotics-Book) · [Documentation site](https://danii9790.github.io/Physical-AI-Humanoid-Robotics-Book/)
 
----
+A structured capstone-course documentation project covering physical AI and humanoid robotics. It reflects an interest in technical learning, research-oriented documentation, and presenting complex topics in an accessible format.
 
-### What I'm Working With
+**Technologies:** Docusaurus, TypeScript, GitHub Pages
 
-- **Agentic AI** — OpenAI Agents SDK, autonomous agent architectures, multi-agent systems
-- **Automation** — Workflow orchestration, API integrations, task scheduling
-- **Full-Stack Web** — Next.js App Router, server components, API design
-- **AI Integration** — Embedding AI assistants into web apps (HuggingFace Spaces, LLM APIs)
-- **CMS & Content** — Sanity headless CMS, structured content management
+### [XDev Intelligence Website](https://github.com/muhammaddaniyalrajput/xdev-intelligence-website)
 
----
+A modern agency website project focused on a clean web experience and maintainable frontend architecture.
 
-### GitHub Stats
+**Technologies:** Next.js, TypeScript, Tailwind CSS
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muhammaddaniyalrajput&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=muhammaddaniyalrajput&theme=tokyonight" alt="Productive Time" />
-</p>
+### [Portfolio](https://www.daniyalxdev.me)
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammaddaniyalrajput&theme=tokyonight" alt="Profile Details" />
-</p>
+My personal portfolio website for presenting my work, interests, and development direction.
 
----
+## Technical Skills
 
-### Connect With Me
+### Programming Languages
 
-<p align="center">
-  <a href="https://github.com/muhammaddaniyalrajput"><img src="https://img.shields.io/badge/GitHub-muhammaddaniyalrajput-181717?logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/muhammaddaniyalrajput"><img src="https://img.shields.io/badge/LinkedIn-muhammaddaniyalrajput-0A66C2?logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.daniyalxdev.me"><img src="https://img.shields.io/badge/Portfolio-daniyalxdev.me-06B6D4?logo=globe&logoColor=white" /></a>
-  <a href="mailto:daniyalashraf9790@gmail.com"><img src="https://img.shields.io/badge/Email-daniyalashraf9790-EA4335?logo=gmail&logoColor=white" /></a>
-</p>
+TypeScript · JavaScript · Python · HTML · CSS
 
----
+### Frontend Development
 
-<sub>Always open to collaborations, freelance work, and new challenges.</sub>
+Next.js · React · Tailwind CSS · Framer Motion · shadcn/ui
+
+### Backend Development
+
+FastAPI · Node.js · Next.js API Routes · REST APIs
+
+### Agentic AI & LLM Applications
+
+OpenAI Agents SDK · RAG pipelines · LangChain · Hugging Face · Gemini API · MCP
+
+### Data & Content Platforms
+
+PostgreSQL · Firestore · Firebase · Sanity CMS
+
+### Tools & Platforms
+
+Git · GitHub · VS Code · Postman · Vercel · Streamlit
+
+## Collaboration
+
+I am open to collaborating on practical AI products, agentic workflows, full-stack applications, and open-source projects. If you are building something in these areas, feel free to connect.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/muhammaddaniyalrajput) · [Send an email](mailto:daniyalashraf9790@gmail.com)
