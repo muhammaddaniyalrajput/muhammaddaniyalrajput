@@ -1,77 +1,49 @@
-# Muhammad Daniyal Rajput
+<h1 align="center"><img src="./hero.svg" width="100%" alt="Muhammad Daniyal Rajput | Agentic AI Developer and Full-Stack Web Developer"></h1>
 
-### Agentic AI Developer · Full-Stack Web Developer · Data Science Student
+<p align="center">
+  <a href="https://www.muhammaddaniyalrajput.me"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/muhammaddaniyalrajput"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:daniyalashraf9790@gmail.com"><strong>Email me</strong></a>
+</p>
 
-I build practical software at the intersection of **agentic AI, LLM applications, backend APIs, and modern web development**. My current direction combines hands-on experimentation with AI agents and automation with full-stack product development using TypeScript, Python, Next.js, and FastAPI.
+I build web applications with **Next.js and FastAPI**. Right now, I’m exploring how AI agents can retrieve information, use tools through MCP, and hand tasks off to one another.
 
-[Portfolio](https://www.daniyalxdev.me) · [LinkedIn](https://www.linkedin.com/in/muhammaddaniyalrajput) · [Email](mailto:daniyalashraf9790@gmail.com)
+I study **Data Science at QUEST University, Nawabshah**, and participate in the **Governor Sindh IT Initiative**.
 
-## About Me
+## Featured work
 
-- Data Science student at **QUEST University Nawabshah** and participant in the **Governor Sindh IT Initiative**.
-- Exploring AI agents, multi-agent systems, RAG workflows, MCP, LLM-powered products, and practical AI research.
-- Building full-stack applications with a focus on clear interfaces, useful APIs, and maintainable project structure.
-- Interested in contributing to open source and growing toward AI engineering and full-stack development opportunities.
+### [Task dashboard · Q4 Hackathon II](https://github.com/muhammaddaniyalrajput/Q4-Hackhthon-II)
 
-## Current Focus
+Users can sign in, create tasks, and update or delete them from a responsive dashboard. I connected the Next.js interface to a FastAPI backend with JWT authentication and PostgreSQL storage.
 
-- Designing and experimenting with agentic workflows and AI automation.
-- Building LLM-enabled applications and retrieval-augmented generation systems.
-- Developing modern web products with Next.js, React, TypeScript, Tailwind CSS, and FastAPI.
-- Learning through projects involving MCP, OpenAI Agents SDK patterns, backend APIs, and AI-powered interfaces.
+[Try the live demo ↗](https://q4-hackhthon-ii.vercel.app) &nbsp; · &nbsp; `TypeScript` `FastAPI` `SQLModel` `PostgreSQL`
 
-## Selected Projects
+### [Physical AI & Humanoid Robotics Book](https://github.com/muhammaddaniyalrajput/Physical-AI-Humanoid-Robotics-Book)
 
-### [Q4 Hackathon II](https://github.com/muhammaddaniyalrajput/Q4-Hackhthon-II) · [Live demo](https://q4-hackhthon-ii.vercel.app)
+I organized capstone course material on physical AI and humanoid robotics into an online book that students can navigate by topic.
 
-A full-stack task-management application with authentication, a responsive dashboard, task CRUD operations, and a FastAPI backend. The project demonstrates end-to-end product development across a Next.js frontend, JWT authentication, SQLModel, PostgreSQL, and API integration.
+[Read the book ↗](https://muhammaddaniyalrajput.github.io/Physical-AI-Humanoid-Robotics-Book/) &nbsp; · &nbsp; `Docusaurus` `TypeScript` `GitHub Pages`
 
-**Technologies:** Next.js, TypeScript, React, Tailwind CSS, FastAPI, SQLModel, PostgreSQL
+### [XDev Intelligence](https://github.com/muhammaddaniyalrajput/xdev-intelligence-website)
 
-### [Physical AI & Humanoid Robotics Book](https://github.com/muhammaddaniyalrajput/Physical-AI-Humanoid-Robotics-Book) · [Documentation site](https://danii9790.github.io/Physical-AI-Humanoid-Robotics-Book/)
+An agency website where I focused on keeping the page layouts clear and the frontend easy to maintain.
 
-A structured capstone-course documentation project covering physical AI and humanoid robotics. It reflects an interest in technical learning, research-oriented documentation, and presenting complex topics in an accessible format.
+[Explore the code ↗](https://github.com/muhammaddaniyalrajput/xdev-intelligence-website) &nbsp; · &nbsp; `Next.js` `TypeScript` `Tailwind CSS`
 
-**Technologies:** Docusaurus, TypeScript, GitHub Pages
+## Tools I work with
 
-### [XDev Intelligence Website](https://github.com/muhammaddaniyalrajput/xdev-intelligence-website)
+| Area | Technologies |
+| --- | --- |
+| AI agents & retrieval | OpenAI Agents SDK, MCP, LangChain, Hugging Face, Gemini API, RAG |
+| Languages | Python, TypeScript, JavaScript, HTML, CSS |
+| Interfaces | React, Next.js, Tailwind CSS, Framer Motion, shadcn/ui, Streamlit |
+| APIs | FastAPI, Node.js, Next.js API routes, REST |
+| Data & content | PostgreSQL, SQLModel, Firebase, Firestore, Sanity CMS |
+| Development & deployment | Git, GitHub, VS Code, Postman, Vercel |
 
-A modern agency website project focused on a clean web experience and maintainable frontend architecture.
+## Let’s build together
 
-**Technologies:** Next.js, TypeScript, Tailwind CSS
+I’m open to **AI engineering and full-stack opportunities** and open-source collaborations. I’d especially like to work on tools that help people find answers in their own documents or automate repetitive tasks.
 
-### [Portfolio](https://www.daniyalxdev.me)
+[Get in touch on LinkedIn](https://www.linkedin.com/in/muhammaddaniyalrajput) · [daniyalashraf9790@gmail.com](mailto:daniyalashraf9790@gmail.com)
 
-My personal portfolio website for presenting my work, interests, and development direction.
-
-## Technical Skills
-
-### Programming Languages
-
-TypeScript · JavaScript · Python · HTML · CSS
-
-### Frontend Development
-
-Next.js · React · Tailwind CSS · Framer Motion · shadcn/ui
-
-### Backend Development
-
-FastAPI · Node.js · Next.js API Routes · REST APIs
-
-### Agentic AI & LLM Applications
-
-OpenAI Agents SDK · RAG pipelines · LangChain · Hugging Face · Gemini API · MCP
-
-### Data & Content Platforms
-
-PostgreSQL · Firestore · Firebase · Sanity CMS
-
-### Tools & Platforms
-
-Git · GitHub · VS Code · Postman · Vercel · Streamlit
-
-## Collaboration
-
-I am open to collaborating on practical AI products, agentic workflows, full-stack applications, and open-source projects. If you are building something in these areas, feel free to connect.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/muhammaddaniyalrajput) · [Send an email](mailto:daniyalashraf9790@gmail.com)
