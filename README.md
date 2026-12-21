@@ -14,7 +14,7 @@
  
 <br/>
  
-<a href="https://www.muhammaddaniyalrajput.me"><img src="https://img.shields.io/badge/Portfolio-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+<a href="https://www.muhammaddaniyal.me"><img src="https://img.shields.io/badge/Portfolio-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
 <a href="https://www.linkedin.com/in/muhammaddaniyalrajput"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:daniyalashraf9790@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/muhammaddaniyalrajput"><img src="https://komarev.com/ghpvc/?username=muhammaddaniyalrajput&label=Profile+Views&color=7C3AED&style=for-the-badge" /></a>
